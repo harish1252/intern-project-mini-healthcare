@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mini health cares</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="healthcare.js" defer></script>
+
+
+</head>
+
+<body>
+
+  <h1 class="text-2xl md:text-3xl font-bold font-sans text-center mt-8 mb-4">
+    <span class="text-blue-600">Health</span> <span>Care Support</span>
+  </h1>
+
+  <p class="text-center text-gray-600 mb-8 mt-8 text-sm font-sans">
+    Use this form to request online doctor support or an appointment.
+    Please fill in your details accurately.
+  </p>
+
+  <form id="healthForm" class="max-w-md mx-auto p-8 bg-white rounded-lg shadow-lg flex flex-col gap-4">
+
+    <section>
+      <div class="flex flex-col gap-1">
+        <label for="patientname" class="text-sm font-semibold">Patient Name</label>
+        <input class="text-sm border border-gray-300 rounded-md p-2" type="text" id="patientname" name="patientname"
+          placeholder="Enter your name" required>
+      </div>
+
+      <div class="flex flex-col gap-1">
+        <label for="dob" class="text-sm font-semibold">Date of Birth</label>
+        <input class="text-sm border border-gray-300 rounded-md p-2" type="date" id="dob" name="dob" required>
+      </div>
+
+
+      <div class="flex flex-col gap-2">
+        <p class="text-sm font-semibold">Gender</p>
+
+        <label class="flex items-center gap-2 text-sm">
+          <input type="radio" name="gender" value="male" required>
+          Male
+        </label>
+
+        <label class="flex items-center gap-2 text-sm">
+          <input type="radio" name="gender" value="female">
+          Female
+        </label>
+
+        <label class="flex items-center gap-2 text-sm">
+          <input type="radio" name="gender" value="other">
+          Other
+        </label>
+      </div>
+
+
+
+      <div class="flex flex-col gap-1">
+        <label for="email" class="text-sm font-semibold">Email</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required
+          class="border border-gray-300 rounded-md p-2 text-sm">
+      </div>
+
+      <div class="flex flex-col gap-1">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required
+          class="border border-gray-300 rounded-md p-2 text-sm">
+      </div>
+
+
+      <div class="flex flex-col gap-1">
+        <label for="desp">Problem Description</label>
+        <textarea id="desp" name="desp" rows="5" placeholder="Describe your health issue"
+          class="border border-gray-300 rounded-md p-2 text-sm"></textarea>
+      </div>
+
+      <button type="submit"
+        class="mt-4 bg-sky-600 hover:bg-sky-700 text-white font-semibold py-2 px-4 rounded-md transition-colors">
+        Submit
+      </button>
+
+
+
+    </section>
+  </form>
+
+
+
+</body>
+
+</html>
